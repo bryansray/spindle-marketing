@@ -109,6 +109,7 @@ h3 { font-size: var(--text-md); }
 @media (min-width: 60rem) {
   .showcase-row { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
   .showcase-row .shot { margin: 0; }
+  .showcase-row:nth-child(even) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
   .showcase-row:nth-child(even) .showcase-text { order: 2; }
 }
 .features h2 { margin-top: 32px; }

@@ -1,18 +1,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ site.Title }}: your combat logs, characters, and guild{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ site.Title }}: fast, explorable logs for Mythic+ and raids{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ .Permalink }}">
-{{- /* The social preview: the home page's screenshot, 1200 wide */}}
-{{- with resources.Get "images/latest-key.png" }}
+{{- /* The social preview: a key's Overview, 1200 wide */}}
+{{- with resources.Get "images/overview.png" }}
 {{- $og := .Resize "1200x jpg q85" }}
 <meta property="og:image" content="{{ $og.Permalink }}">
 <meta property="og:image:width" content="{{ $og.Width }}">
 <meta property="og:image:height" content="{{ $og.Height }}">
-<meta property="og:image:alt" content="Spindle's summary of a Mythic+ key: missed kicks, defensives, and deaths, each explained.">
+<meta property="og:image:alt" content="Spindle's Overview of a Mythic+ key: damage and healing over time, then the group and each player's damage and healing.">
 <meta name="twitter:card" content="summary_large_image">
 {{- end }}
 <link rel="canonical" href="{{ .Permalink }}">

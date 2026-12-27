@@ -9,7 +9,7 @@ Spindle reads the combat log file the game writes to your disk, the same file ot
 
 ## Do I need an addon?
 
-No. Advanced combat logging is a game setting. The Spindle addon is optional: it turns combat logging on for you in dungeons and raids, so you don't forget.
+No. Advanced combat logging is a game setting. The Spindle addon is optional: it turns combat logging on for you in raids and Mythic dungeons, so you don't forget.
 
 ## Does everyone in the group need Spindle?
 

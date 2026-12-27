@@ -5,7 +5,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Your World of Warcraft combat logs, characters, and guild in one place: fast to explore, and it tells you what mattered."
+  description = "Fast, explorable World of Warcraft logs for your Mythic+ keys and raids, with your characters and your guild in the same place."
   appURL = "https://app.spindlelogs.com"
   signInURL = "https://app.spindlelogs.com/login"
   installURL = "/download/"

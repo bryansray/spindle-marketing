@@ -33,6 +33,6 @@ If macOS says Spindle **is damaged** or can't be checked for malicious software,
 
 ## Then sign in
 
-In the welcome window, click **Sign in**: Spindle's site opens to approve it, one click with your Battle.net sign-in. Then play a key with advanced combat logging on. Spindle can add its addon, which turns logging on for you in dungeons and raids. Your keys show on your home page as each one ends.
+In the welcome window, click **Sign in**: Spindle's site opens to approve it, one click with your Battle.net sign-in. Then play a key with advanced combat logging on. Spindle can add its addon, which turns logging on for you in raids and Mythic dungeons. Your keys show on your home page as each one ends.
 
 Spindle keeps itself up to date, installing each new version between keys once it has checked the signature.

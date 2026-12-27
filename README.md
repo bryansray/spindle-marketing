@@ -17,7 +17,7 @@ The app itself lives in the separate `analyzer` repository; its dashboard is at 
 | `hugo.toml` | Site config: URLs for the app, sign-in, the Download page, and the downloads bucket (`[params]`), the menu |
 | `content/` | One Markdown file per page; the home page's hero screenshot, tour, and feature cards are in `_index.md`'s front matter |
 | `layouts/` | Templates (`_default/baseof.html` is the shell; `partials/` holds the header, footer, call-to-action, `shot.html`, and `mark.html`, the brand mark from the analyzer repo's `brand/spindle-mark.svg`, drawn in the accent like the app's header; `shortcodes/shot.html` puts a screenshot in a Markdown page) |
-| `assets/images/` | Screenshots of the app, full-size PNGs at 2x; Hugo serves them as WebP at 720, 1200, and 1800 wide, and crops `latest-key.png` into the social preview image |
+| `assets/images/` | Screenshots of the app, full-size PNGs at 2x; Hugo serves them as WebP at 720, 1200, and 1800 wide, and resizes `overview.png` into the social preview image |
 | `assets/css/tokens.css` | The app's "Ledger" design tokens, copied from the analyzer repo's `dashboard/src/tokens.css`; keep them in step by hand |
 | `assets/css/site.css` | This site's layout |
 | `assets/css/fonts.css`, `static/fonts/` | IBM Plex Sans (400, 500, 600) and Mono (400, 500), Latin and Latin Extended, copied from the analyzer repo's dashboard (`@fontsource` 5.3.0) and served from this site; licences in `static/fonts/OFL-IBM-Plex-Sans.txt` and `static/fonts/OFL-IBM-Plex-Mono.txt` |
@@ -35,10 +35,10 @@ The app itself lives in the separate `analyzer` repository; its dashboard is at 
 
 ## Screenshots
 
-Taken from the analyzer repo's `just cloud-demo` (the demo user, Demo#1001, signed in through the fake Battle.net), dark theme, at 1440 wide and a device pixel ratio of 2, then cropped to the panel being shown. Character names are the user's own group's. Retake them when the screens they show change. In a page:
+Taken from the analyzer repo's `just cloud-demo` (the demo user, Demo#1001, signed in through the fake Battle.net), dark theme, at 1440 wide and a device pixel ratio of 2, then cropped to the panel being shown. Character names are the user's own group's; raid shots leave the raiders' names out. Hide the spec icons (`img[src*="/icons/"]`): they're Blizzard's art. The Map isn't shown, as it draws Blizzard's dungeon maps. Retake them when the screens they show change. In a page:
 
 ```
-{{</* shot name="explorer" alt="What the screenshot shows, for someone who can't see it" caption="Optional" */>}}
+{{</* shot name="overview" alt="What the screenshot shows, for someone who can't see it" caption="Optional" */>}}
 ```
 
 ## Hosting

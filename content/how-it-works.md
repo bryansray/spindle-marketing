@@ -5,7 +5,7 @@ cta: true
 ---
 
 1. **Turn on advanced combat logging** in the game. One logger in the group captures all five players.
-2. **Install the Spindle app** on Windows or macOS and sign in with Battle.net. It finds your logs folder, follows the combat log as you play, and uploads it. It can install the Spindle addon, which turns combat logging on for you in dungeons and raids.
+2. **Install the Spindle app** on Windows or macOS and sign in with Battle.net. It finds your logs folder, follows the combat log as you play, and uploads it. It can install the Spindle addon, which turns combat logging on for you in raids and Mythic dungeons.
 3. **Open Spindle in your browser.** Each pull's results arrive a few seconds after it ends.
 
 ## Why the analysis runs in the cloud
